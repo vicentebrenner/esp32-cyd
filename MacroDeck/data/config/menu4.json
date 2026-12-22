@@ -1,0 +1,38 @@
+{
+  "logo0": "winsettings.bmp",
+  "logo1": "desktop.bmp",
+  "logo2": "lock.bmp",
+  "logo3": "settings.bmp",
+  "logo4": "taskmanager.bmp",
+  "logo5": "home.bmp",
+  "button0":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "5", "4", "0" ],
+    "valuearray": [ "4", "i", "0" ]
+  },
+  "button1":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "5", "4", "0" ],
+    "valuearray": [ "4", "d", "0" ]
+  },
+  "button2":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "5", "4", "0" ],
+    "valuearray": [ "4", "l", "0" ]
+  },
+  "button3":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "0", "0", "0" ],
+    "valuearray": [ "0", "0", "0" ]
+  },
+  "button4":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "5", "5", "2" ],
+    "valuearray": [ "1", "2", "12" ]
+  }
+}

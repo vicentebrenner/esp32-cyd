@@ -1,0 +1,38 @@
+{
+  "logo0": "spotify.bmp",
+  "logo1": "youtube.bmp",
+  "logo2": "play.bmp",
+  "logo3": "volumedown.bmp",
+  "logo4": "volumeup.bmp",
+  "logo5": "home.bmp",
+  "button0":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "10", "0", "0" ],
+    "valuearray": [ "6", "0", "0" ]
+  },
+  "button1":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "10", "0", "0" ],
+    "valuearray": [ "9", "0", "0" ]
+  },
+  "button2":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "3", "0", "0" ],
+    "valuearray": [ "4", "0", "0" ]
+  },
+  "button3":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "3", "0", "0" ],
+    "valuearray": [ "2", "0", "0" ]
+  },
+  "button4":{
+    "latch": false,
+    "latchlogo": "",
+    "actionarray": [ "3", "0", "0" ],
+    "valuearray": [ "3", "0", "0" ]
+  }
+}

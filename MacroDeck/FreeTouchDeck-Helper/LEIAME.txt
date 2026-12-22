@@ -1,0 +1,37 @@
+Essa pasta nao entra no git (o executavel tem mais de 100MB, acima do limite do GitHub).
+
+Se precisar baixar de novo:
+https://github.com/DustinWatts/FreeTouchDeck-Helper/releases/download/v0.0.3/FreeTouchDeck-Helper-Windows.zip
+
+Configuracao usada (campos "Helper X"):
+Helper 1: "C:\Program Files\Google\Chrome\Application\chrome.exe"
+Helper 2: "C:\Program Files (x86)\Steam\steam.exe"
+Helper 3: explorer.exe
+Helper 4: "%LOCALAPPDATA%\Discord\Update.exe" --processStart Discord.exe
+Helper 5: "C:\Program Files (x86)\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe"
+Helper 6: explorer.exe shell:AppsFolder\SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify
+Helper 7: "%LOCALAPPDATA%\Programs\Microsoft VS Code\Code.exe"
+Helper 8: explorer.exe shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude
+Helper 9: "C:\Program Files\Google\Chrome\Application\chrome.exe" https://www.youtube.com
+Helper 10: (livre)
+Helper 11: "C:\Riot Games\Riot Client\RiotClientServices.exe"
+
+Atalhos de teclado configurados na tela do OBS do MacroDeck (Ctrl+Alt+<tecla>):
+  Ctrl+Alt+S = Iniciar/Parar Transmissao
+  Ctrl+Alt+R = Iniciar/Parar Gravacao
+  Ctrl+Alt+M = Mutar/Desmutar Microfone (dentro do OBS)
+  Ctrl+Alt+1 = Mudar para Cena 1
+  Ctrl+Alt+2 = Mudar para Cena 2
+  Esses 5 atalhos precisam ser configurados manualmente dentro do OBS,
+  em Configuracoes > Atalhos de Teclado (Settings > Hotkeys):
+  - Iniciar Transmissao E Parar Transmissao -> os dois no Ctrl+Alt+S
+  - Iniciar Gravacao E Parar Gravacao -> os dois no Ctrl+Alt+R
+  - Mutar/Desmutar Microfone (Mic/Aux) -> Ctrl+Alt+M
+  - "Mudar para cena: <nome da cena 1>" -> Ctrl+Alt+1
+  - "Mudar para cena: <nome da cena 2>" -> Ctrl+Alt+2
+
+Atalhos do Xbox Game Bar usados no MacroDeck (nativos do Windows, nao
+precisam de configuracao):
+  Home (botao inferior direito) = Win+Alt+G -> grava os ultimos 30s
+  Jogos (ultimo botao)          = Win+G     -> abre a barra de overlay
+Trabalho (ultimo botao) = OBS (abre a tela com os atalhos de live)

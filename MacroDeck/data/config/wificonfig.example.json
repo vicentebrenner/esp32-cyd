@@ -1,0 +1,8 @@
+{
+	"ssid": "YOUR_WIFI_SSID",
+	"password": "YOUR_WIFI_PASSWORD",
+	"wifimode": "WIFI_STA",
+	"wifihostname": "freetouchdeck",
+	"attempts": 40,
+	"attemptdelay": 500
+}

@@ -1,0 +1,10 @@
+
+.DS_Store
+data/config/wificonfig.json
+.vscode/c_cpp_properties.json
+.vscode/arduino.json
+.vscode/settings.json
+
+# App de terceiros (executavel de 105MB, acima do limite de 100MB do GitHub)
+FreeTouchDeck-Helper/*
+!FreeTouchDeck-Helper/LEIAME.txt

@@ -1,0 +1,5 @@
+config.h
+wificonfig.json
+*.bin
+.vscode/
+.DS_Store
